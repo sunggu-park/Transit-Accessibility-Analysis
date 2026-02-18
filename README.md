@@ -7,6 +7,14 @@ This project was completed as part of the **University of Toronto GGR442H5 Capst
 
 ---
 
+## 📌 Objectives
+
+*   Identify **Indigenous and rural communities** with limited access to public transportation
+*   Evaluate **walkable access to public transit** (3, 5, 10 minutes)
+*   Detect **underserved areas** using service area analysis
+*   Determine **environmentally and topographically suitable locations** for new transit infrastructure
+*   Provide **actionable recommendations** to support equitable transportation planning
+
 ## 🧭 Study Area
 
 - Province: **Alberta, Canada**
@@ -16,13 +24,21 @@ This project was completed as part of the **University of Toronto GGR442H5 Capst
 
 These cities were selected due to their proximity to high-density Indigenous communities.
 
-## 📌 Project Objectives
 
-*   Identify **Indigenous and rural communities** with limited access to public transportation
-*   Evaluate **walkable access to public transit** (3, 5, 10 minutes)
-*   Detect **underserved areas** using service area analysis
-*   Determine **environmentally and topographically suitable locations** for new transit infrastructure
-*   Provide **actionable recommendations** to support equitable transportation planning
+## 📂 Data Sources
+
+The following datasets were utilized for this project's analysis and visualization:
+
+*   **Fort McMurray Transit GTFS:** [Transitland](https://www.transit.land)
+*   **Lethbridge Transit GTFS:** [Lethbridge Open Data](https://opendata.lethbridge.ca/documents/e5ce3aa182114d66926d06ba732fb668/about])
+*   **Hospital Locations:** [University of Toronto Library](https://utoronto.maps.arcgis.com/home/item.html?id=5cf77acae012484abd92b79ce3ea9dd0)
+*   **Alberta Provincial Electoral Boundaries (Indigenous Population Data):** [Univeristy of Lethbridge Library](https://library.ulethbridge.ca/spatial_data/alberta_data)
+*   **Alberta Electoral Divisions:** [Alberta Geospatial Portal](https://geospatial.alberta.ca/portal/home/item.html?id=85b227849e194a87994399f51acd2038)
+*   **Land-use/Land-cover Classification of Alberta:** [Alberta Geological Survey (AGS)](https://ags.aer.ca/publication/dig-2021-0019)
+*   **Alberta Provincial Digital Elevation Model:** [Ablerta Open Data](https://open.alberta.ca)
+*   **Alberta Roads:** [Ablerta Open Data](https://open.alberta.ca)
+*   **Alberta Railways:** [University of Toronto Library](https://utoronto.maps.arcgis.com)
+
 
 ## 🛠 Methodology
 
@@ -53,20 +69,6 @@ To address the identified gaps, a suitability analysis was conducted to determin
 ### Data Visualization
 Findings from both analyses were visualized using maps to highlight population density, existing routes, service areas, and suitable development sites.
 
-
-## 📂 Data Sources
-
-The following datasets were utilized for this project's analysis and visualization:
-
-*   **Fort McMurray Transit GTFS:** [Transitland](https://www.transit.land)
-*   **Lethbridge Transit GTFS:** [Lethbridge Open Data](https://opendata.lethbridge.ca/documents/e5ce3aa182114d66926d06ba732fb668/about])
-*   **Hospital Locations:** [University of Toronto Library](https://utoronto.maps.arcgis.com/home/item.html?id=5cf77acae012484abd92b79ce3ea9dd0)
-*   **Alberta Provincial Electoral Boundaries (Indigenous Population Data):** [Univeristy of Lethbridge Library](https://library.ulethbridge.ca/spatial_data/alberta_data)
-*   **Alberta Electoral Divisions:** [Alberta Geospatial Portal](https://geospatial.alberta.ca/portal/home/item.html?id=85b227849e194a87994399f51acd2038)
-*   **Land-use/Land-cover Classification of Alberta:** [Alberta Geological Survey (AGS)](https://ags.aer.ca/publication/dig-2021-0019)
-*   **Alberta Provincial Digital Elevation Model:** [Ablerta Open Data](https://open.alberta.ca)
-*   **Alberta Roads:** [Ablerta Open Data](https://open.alberta.ca)
-*   **Alberta Railways:** [University of Toronto Library](https://utoronto.maps.arcgis.com)
 
 
 ## 🚀 Key Results & Insights
